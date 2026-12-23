@@ -43,3 +43,7 @@ Quit Rectangle first: both apps would react to the same shortcuts.
 ```sh
 swift test
 ```
+
+## License
+
+[MIT](LICENSE)
